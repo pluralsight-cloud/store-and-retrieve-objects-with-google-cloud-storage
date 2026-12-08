@@ -1,0 +1,25 @@
+sku,product,origin,roast,on_hand_kg,reorder_level_kg,last_counted
+CP-ETH-YRG-01,Yirgacheffe Natural,Ethiopia,Light,11.4,18,2025-09-30
+CP-ETH-GUJ-02,Guji Washed,Ethiopia,Light,6.5,10,2025-09-26
+CP-KEN-AA-03,Kenya AA Nyeri,Kenya,Medium,14.9,12,2025-09-28
+CP-RWA-BUR-04,Rwanda Lake Kivu,Rwanda,Medium,19.2,10,2025-09-27
+CP-COL-HUI-05,Huila Supremo,Colombia,Medium,70.3,25,2025-09-30
+CP-COL-NAR-06,Narino Excelso,Colombia,Medium-dark,60.5,20,2025-09-29
+CP-GUA-ANT-07,Guatemala Antigua,Guatemala,Medium,29.0,10,2025-09-30
+CP-GUA-HUE-08,Huehuetenango Washed,Guatemala,Medium-dark,23.6,20,2025-09-28
+CP-CRI-TAR-09,Costa Rica Tarrazu,Costa Rica,Light,39.2,18,2025-09-29
+CP-PAN-GEI-10,Panama Boquete,Panama,Light,52.1,18,2025-09-30
+CP-BRA-CER-11,Brazil Cerrado,Brazil,Medium-dark,37.9,12,2025-09-29
+CP-BRA-SUL-12,Brazil Sul de Minas,Brazil,Dark,7.1,10,2025-09-29
+CP-SUM-MAN-13,Sumatra Mandheling,Indonesia,Dark,42.8,25,2025-09-26
+CP-JAV-EST-14,Java Estate,Indonesia,Medium-dark,52.3,18,2025-09-28
+CP-PNG-SIG-15,Papua New Guinea Sigri,Papua New Guinea,Medium,27.2,20,2025-09-30
+CP-IND-MON-16,Monsooned Malabar,India,Medium-dark,33.3,12,2025-09-26
+CP-HON-MAR-17,Honduras Marcala,Honduras,Medium,61.9,20,2025-09-26
+CP-NIC-JIN-18,Nicaragua Jinotega,Nicaragua,Medium,46.7,18,2025-09-28
+CP-PER-CAJ-19,Peru Cajamarca Organic,Peru,Medium,10.0,15,2025-09-26
+CP-MEX-CHI-20,Mexico Chiapas Organic,Mexico,Medium-dark,20.4,20,2025-09-30
+CP-BLD-HSE-21,House Blend,Blend,Medium,12.3,15,2025-09-30
+CP-BLD-ESP-22,Espresso Blend,Blend,Dark,54.4,25,2025-09-29
+CP-BLD-BRK-23,Breakfast Blend,Blend,Light,31.7,10,2025-09-30
+CP-DEC-SWP-24,Decaf Swiss Water,Colombia,Medium,31.8,10,2025-09-27
