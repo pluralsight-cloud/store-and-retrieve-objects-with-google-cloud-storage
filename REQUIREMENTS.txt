@@ -1,0 +1,55 @@
+WIRED BRAIN COFFEE - OPERATIONS ANALYTICS
+New reports bucket: requirements and request
+=============================================================================
+
+Welcome to the Operations Analytics team. Here is today's task: set up a Cloud Storage bucket
+for the reporting team and load the two inventory files they need. Work in
+the Google Cloud console, using the project assigned to you.
+
+
+1. CREATE THE BUCKET
+-----------------------------------------------------------------------------
+Create one new Cloud Storage bucket with these settings:
+
+  Name:                      wiredbrain-reports-<project-id>
+                             (replace <project-id> with your project ID)
+  Location type:             Region
+  Region:                    us-central1 (Iowa)
+  Default storage class:     Standard
+  Access control:            Uniform
+  Public access prevention:  Enforced (public access blocked)
+
+Leave all other settings at their defaults.
+
+Before you move on, confirm the bucket appears in your project's list of
+buckets with the settings above.
+
+
+2. ADD THE INVENTORY FILES
+-----------------------------------------------------------------------------
+The reporting team needs these two files in the new Reports bucket. Each file must
+keep its original file name and be stored under the folder path shown:
+
+  inventory/2025/inventory-2025-10-corrected.csv
+  inventory/2025/inventory-2025-11.csv
+
+Request from Jordan Ellis, Operations Analytics:
+
+  "Hi - thanks for setting this up. The reporting team needs October's
+  corrected inventory file and November's inventory file in the new bucket.
+  Both are in our archive bucket, under inventory/2025/. Use the corrected
+  version for October; we only report from that one. Let me know once both
+  are in place."
+
+Use the console to get each file from where it is stored, and then upload
+it to the new bucket. Console access is all you need.
+
+
+3. CONFIRM YOUR WORK
+-----------------------------------------------------------------------------
+When you finish, the new bucket should contain exactly the two objects
+listed in section 2, at the paths shown. For each object, confirm that:
+
+  - It appears in the bucket at the correct path.
+  - You can download it from the new bucket and open it.
+  - The contents are the correct month's inventory data.
